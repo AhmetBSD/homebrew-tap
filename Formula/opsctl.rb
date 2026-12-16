@@ -2,27 +2,27 @@
 class Opsctl < Formula
   desc "Command-line tool for the contracts of an operations platform"
   homepage "https://github.com/AhmetBSD/opsctl-releases"
-  version "1.0.1104"
+  version "1.0.1128"
 
   on_macos do
     on_arm do
-      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1104/opsctl_1.0.1104_darwin_arm64.tar.gz"
-      sha256 "3cde8b7bdaab50bffd7989fd20beb895845c15e7011ced9c05480db82ddf7e3a"
+      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1128/opsctl_1.0.1128_darwin_arm64.tar.gz"
+      sha256 "7a56832e9ac49a3b20584c2af1ceb706c13e1f4e3fc8b6be09c535249309a422"
     end
     on_intel do
-      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1104/opsctl_1.0.1104_darwin_amd64.tar.gz"
-      sha256 "9e940499300afa005458260e1016f4625e50a38bcec8cb471d1e3ed3133c1fe4"
+      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1128/opsctl_1.0.1128_darwin_amd64.tar.gz"
+      sha256 "3869dc03c0f13ca0f245b5c3e571e275af74f40299656585cb3b985078b6858e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1104/opsctl_1.0.1104_linux_arm64.tar.gz"
-      sha256 "9120a0006bdbaf2b1827df16602bc38f774a33e67e0e2caf172c92c1ef0bdc2b"
+      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1128/opsctl_1.0.1128_linux_arm64.tar.gz"
+      sha256 "c7783029771ef400f10e97154e67857507f552469e17be7ec7c5f0028c51d90f"
     end
     on_intel do
-      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1104/opsctl_1.0.1104_linux_amd64.tar.gz"
-      sha256 "0feb20cafa5e6156e8e7bdece3431d8efc814053d59bee563d2a94fe8fc51c07"
+      url "https://github.com/AhmetBSD/opsctl-releases/releases/download/opsctl-v1.0.1128/opsctl_1.0.1128_linux_amd64.tar.gz"
+      sha256 "bbd5284fcc1b45a0f3d16ed7c04706371b52b4faaf363ed9e8fb92f04e2ada75"
     end
   end
 
